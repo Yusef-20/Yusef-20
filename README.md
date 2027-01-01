@@ -110,7 +110,11 @@
 </p>
 
 ---
+## Collaborative Projects
 
+- [Adaptive Cache Engine](https://github.com/nikitaito/Adaptive-Cache-Engine)
+- [GitLite](https://github.com/nikitaito/GitLite)
+- [Unmatched](https://github.com/kiarash86/unmatched)
 <!-- ================= CONNECT ================= -->
 
 <h2 align="center">🤝 Connect With Me</h2>
