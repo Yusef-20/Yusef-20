@@ -56,6 +56,17 @@
   <i>Learning, Building, and Improving Every Day.</i>
 </p>
 
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Yusef-20&show_icons=true&theme=tokyonight&hide_border=true"
+  />
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yusef-20&layout=compact&theme=tokyonight&hide_border=true"
+  />
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" width="100%" />
 </p>
