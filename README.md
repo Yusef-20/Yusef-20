@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**Yusef-20/Yusef-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<h1 align="center">Hi, I'm [Yousef] 👋</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">
+Computer Science Student | C++ Developer
+</h3>
+
+<p align="center">
+Learning, Building, and Improving Every Day.
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Science Student
+- 💻 Working with C++
+- 🧠 Interested in Data Structures and Algorithms
+- 🚀 Building programming projects
+- 📚 Always learning new things
+
+## 🛠️ Technologies & Tools
+
+- C++
+- Git
+- GitHub
+- CMake
+
+## 🚀 Featured Projects
+
+### Adaptive Cache Engine
+A C++17 project focused on cache management,
+replacement strategies, and data structures.
+
+---
+
+## 📫 Contact
+
+- GitHub: [Yusef-20](https://github.com/Yusef-20)
